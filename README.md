@@ -1,16 +1,58 @@
-# React + Vite
+# AcademiaCode - Frontend Client 🎨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
+  <img src="https://github.com/AcademiaCode/.github/blob/main/Icon.png?raw=true" alt="AcademiaCode Logo" width="100">
+  <br>
+  <strong>User Interface & Interactive Code Playground</strong>
+  <br>
+  <a href="https://academiacode.netlify.app/"><strong>🌐 Kunjungi Demo Website</strong></a>
+</div>
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📋 Tentang Modul Ini
+Repository ini berisi *source code* antarmuka pengguna (Frontend) untuk **AcademiaCode**. Dibangun menggunakan React dan Vite, modul ini menyediakan pengalaman interaktif untuk coding, diskusi, dan gamifikasi bagi pengguna.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧑‍💻 Alur Pengguna (User Interaction)
 
-## Expanding the ESLint configuration
+Berikut adalah **Use Case Diagram** yang menggambarkan fitur apa saja yang dapat diakses oleh *User* (Pembelajar) melalui antarmuka ini:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Use Case Diagram](https://github.com/AcademiaCode/.github/blob/main/use_case_diagram.jpg?raw=true)
+
+---
+
+## 🛠️ Tech Stack (Frontend)
+* **Core:** React.js + Vite
+* **Styling:** Tailwind CSS
+* **State Management:** React Hooks
+* **HTTP Client:** Axios / Fetch
+
+---
+
+## 🚀 Cara Menjalankan (Local Development)
+
+1.  **Clone Repository & Install Dependencies**
+    ```bash
+    git clone [https://github.com/AcademiaCode/frontend.git](https://github.com/AcademiaCode/frontend.git)
+    cd frontend
+    npm install
+    ```
+
+2.  **Konfigurasi Environment**
+    Buat file `.env` untuk menghubungkan ke backend:
+    ```env
+    VITE_API_URL="http://localhost:3000/api"
+    ```
+
+3.  **Jalankan Aplikasi**
+    ```bash
+    npm run dev
+    ```
+    Aplikasi berjalan di `http://localhost:5173`
+
+---
+<div align="center">
+  Bagian dari organisasi <a href="https://github.com/AcademiaCode"><strong>AcademiaCode</strong></a>.
+</div>
